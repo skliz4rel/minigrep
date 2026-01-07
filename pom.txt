@@ -1,0 +1,6 @@
+This it he file that woud be used to test
+The cli program that we are building
+This tutorial is very intereting friend
+What do you want me to to now
+I am on the edge of becoming a Rust software engineer
+Yes I can do all things through chrust that strengthens me my friend.
